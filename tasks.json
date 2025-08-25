@@ -1,0 +1,14 @@
+[
+    {
+        "task": "Write an Email",
+        "done": false
+    },
+    {
+        "task": "Upload Picture on LinkedIn",
+        "done": true
+    },
+    {
+        "task": "Create repositary in GitHub for Codveda Techonlogies's Tasks",
+        "done": true
+    }
+]
